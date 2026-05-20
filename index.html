@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+      <!--  diletakan diatas, agar font nya bisa digunakan oleh p5.js  -->
+      <script src="webfontloader.js"></script>
+      <script>
+        WebFont.load({
+          google: {
+            families: ['Gloria Hallelujah']
+          }
+        });
+      </script>
+      <script src="p5.js"></script>
+      
+      <link href="https://cdn.jsdelivr.net/npm/halfmoon@1.1.1/css/halfmoon-variables.min.css" rel="stylesheet" />
+      <link rel="stylesheet" type="text/css" href="style.css">
+      <meta charset="utf-8">
+    
+    </head>
+    
+    <body>
+        <div class="row m-20">
+            <div class="col-sm pr-sm-20">
+                <div class="form-row row-eq-spacing-sm">
+                    <div class="col-sm">
+                      <label for="top-left">Kiri Atas</label>
+                      <input type="text" class="form-control" id="top-left" oninput="topLeftText = this.value">
+                    </div>
+                    <div class="col-sm">
+                      <label for="top-center">Tengah Atas</label>
+                      <input type="text" class="form-control" id="top-center" oninput="topCenterText = this.value">
+                    </div>
+                </div>
+                <div class="form-row row-eq-spacing-sm">
+                    <div class="col-sm">
+                      <label for="top-right">Kanan Atas</label>
+                      <input type="text" class="form-control" id="top-right" oninput="topRightText = this.value">
+                    </div>
+                    <div class="col-sm">
+                      <label for="bottom-left">Kiri Bawah</label>
+                      <input type="text" class="form-control" id="bottom-left" oninput="bottomLeftText = this.value">
+                    </div>
+                </div>
+                <div class="form-row row-eq-spacing-sm">
+                    <div class="col-sm">
+                      <label for="bottom-center">Tengah Bawah</label>
+                      <input type="text" class="form-control" id="bottom-center" oninput="bottomCenterText = this.value">
+                    </div>
+                    <div class="col-sm">
+                      <label for="bottom-right">Kanan Bawah</label>
+                      <input type="text" class="form-control" id="bottom-right" oninput="bottomRightText = this.value">
+                    </div>
+                </div>
+                <div class="form-row row-eq-spacing-sm">
+                    <div class="col">
+                        <label for="body">Body</label>
+                        <textarea class="form-control h-300" id="body" oninput="bodyText = this.value" style="resize: none;"></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm">
+                <div id="paper" class="d-flex justify-content-center"></div>
+            </div>
+        </div>
+        <script src="sketch.js"></script>
+    </body>
+</html>
